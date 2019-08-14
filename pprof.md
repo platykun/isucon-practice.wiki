@@ -42,3 +42,7 @@ pprof.StartCPUProfile(f)
 go tool pprof myprog mycpu.prof
 > web
 ```
+
+出力イメージ
+
+https://github.com/platykun/isucon-practice/blob/master/svg/pprof004.svg
